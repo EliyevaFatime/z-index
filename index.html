@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">Logo</div>
+    <ul class="nav-links">
+      <li><a href="#">Ana Səhifə</a></li>
+      <li><a href="#">Haqqımızda</a></li>
+      <li><a href="#">Xidmətlər</a></li>
+    </ul>
+  </nav>
+  <main class="container">
+    
+    <section class="card-section">
+      <div class="card card-red">
+        <h3>Qırmızı Kart</h3>
+        <p>Bu kart z-index: 1 dəyərinə malikdir və arxada qalır.</p>
+      </div>
+
+      <div class="card card-blue">
+        <h3>Mavi Kart</h3>
+        <p>Bu kart z-index: 2 dəyəri ilə öndə görünür.</p>
+        <button class="btn">Daha çox</button>
+      </div>
+    </section>
+
+    <p>Səhifəni aşağı scroll etdikdə Navbarın yuxarıda sabit qaldığını görə bilərsiniz.</p>
+
+  </main>
+  <div class="overlay">
+    <div class="modal">
+      <h2>Modal Başlığı</h2>
+      <p>Bu modal pəncərəsi ekranın tam mərkəzindədir və z-index sayəsində bütün elementlərin (o cümlədən navbarın) üstündə yerləşir.</p>
+      <button class="close-modal-btn" onclick="document.querySelector('.overlay').style.display='none'">Bağla</button>
+    </div>
+  </div>    
+</body>
+</html>
